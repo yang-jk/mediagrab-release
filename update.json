@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.2",
+  "versionCode": 5,
+  "versionName": "0.2.3",
   "changelog": "- 底栏完全对齐官方 demo：GridView / Theme / Settings 三图标，无自加组件\n- 应用内更新源切换为 Gitee，国内直连 1 秒内可达，不再依赖 GitHub 反代\n- CI 构建完成后自动把 APK 与 update.json 推送到公开的 Gitee 发布仓库\n- 版本检测支持强制更新标记，清单拉取失败时给出明确提示",
-  "apkUrl": "https://gitee.com/su-zijie21/mediagrab-release/releases/download/v0.2.2/MediaGrab-0.2.2.apk",
-  "pageUrl": "https://gitee.com/su-zijie21/mediagrab-release/releases/tag/v0.2.2",
-  "sha256": "c280696930fdb3473313998bc6625863035a9ac9c55da49b751d09ce9c53f209",
-  "size": 5035945,
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.2.3.apk",
+  "pageUrl": "https://github.com/yang-jk/mediagrab-release",
+  "sha256": "6eca59ab5c0f8d81040b7deac5f6466a94d58afd6891d2f3384da172126ec14f",
+  "size": 5035949,
   "force": false
 }
