@@ -1,10 +1,10 @@
 {
   "versionCode": 5,
   "versionName": "0.2.3",
-  "changelog": "- 底栏完全对齐官方 demo：GridView / Theme / Settings 三图标，无自加组件\n- 应用内更新源切换为 Gitee，国内直连 1 秒内可达，不再依赖 GitHub 反代\n- CI 构建完成后自动把 APK 与 update.json 推送到公开的 Gitee 发布仓库\n- 版本检测支持强制更新标记，清单拉取失败时给出明确提示",
+  "changelog": "- 安装包体积从 37MB 降到 4.8MB：开启 R8 代码裁剪与资源压缩\n- 应用内更新源改用 jsDelivr CDN，国内 1 秒可达，不再依赖任何反代\n- 构建完成后自动发布到公开仓库并刷新 CDN 缓存\n- 每次构建结果通过 Server酱 推送到微信，成功与失败都会通知\n- 底栏图标与官方 demo 一致：GridView / Theme / Settings",
   "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.2.3.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "6eca59ab5c0f8d81040b7deac5f6466a94d58afd6891d2f3384da172126ec14f",
+  "sha256": "59a7a8a1b806bfc1a6a976c653301ee9a49819b6a74ecee02cca261c308b9a61",
   "size": 5035949,
   "force": false
 }
