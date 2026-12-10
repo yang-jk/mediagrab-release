@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "0.3.13",
-  "changelog": "- 设置页下拉换成 COUI 菜单组件（io.github.itoseo:coui 的 com.itos.coui.menu.Menu）：不打勾时选中项铺主色 12% 圆角块、文字切主色，尾部不占图标槽；菜单从手指处弹出\n- 解析失败时把具体解析源与异常类型/信息显示在首页，不再只有一句“解析失败”\n- 首页去掉“解析通道 / 内置解析 / 用外部重试”，解析统一按设置页的源顺序自动跑\n- 小红书：登录页与解析 WebView 用同一串 UA，解析改为轮询等待页面渲染完成",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.13.apk",
+  "versionCode": 32,
+  "versionName": "0.4.0",
+  "changelog": "- UI 整体切换到 COUI-Kit（io.github.itoseo:coui 17.0.0），移除原 suqi8/coui 全部依赖\n- 顶栏、页面骨架、菜单、列表、按钮、输入框、弹窗、底部面板、筛选栏、底栏全部换成 COUI 现成组件，带回窗口级模糊与光斑\n- 导航改用 navigation3，底栏使用 COUI NavigationBar，支持返回手势页间过渡\n- 关于页换成品牌渐变主视觉，更新弹窗与下载进度改用 COUI 弹窗与自绘进度条\n- 侧边竖向滚动条移除（COUI-Kit 未提供），提示信息改用 Toast",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.4.0.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "4cc3064f1d49af249497e18d14b814d6275d895d29ee410db64b0e9aaa794549",
-  "size": 5376455,
+  "sha256": "c7fcf680eeb561f31deafd1403a48f12942f9cff07592d77a5a5e777474b6c4f",
+  "size": 5318074,
   "force": false
 }
