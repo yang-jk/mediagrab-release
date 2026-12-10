@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "0.3.6",
-  "changelog": "- 新增原生小红书登录页：手机号 + 验证码自己输入，“获取验证码/登录”按钮驱动后台隐藏 WebView 完成登录，另留“改用扫码登录”入口；登录成功以 Cookie 里的 web_session 为准\n- 从登录页返回解析页会自动重读登录态，「去登录」会立刻变成「已登录」\n- 修复：解析源描述类与历史 ParseSource 枚举重名导致无法编译\n- 修复：小红书视频流解析（新版 EF* 分组）、状态读取回退（走 JSON.parse）\n- 下载卡片使用 COUI 可交互 Card 的按压反馈，点卡片弹底部操作面板\n- 设置 · 解析页：解析源一张列表，长按拖动排序、单独开关、点状态检测连通性，不再分内置与外部",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.6.apk",
+  "versionCode": 19,
+  "versionName": "0.3.7",
+  "changelog": "- 修复“关掉的解析源仍参与解析”：解析链不再把未启用的源补回来，开关现在真生效\n- 下线三个实测不可用的源：X · Syndication（请求超时）、X · 直连（x.com 不可达）、Twitter 视频下载器（接口 403）\n- SnapAny 不再接手小红书（网页端仅会员可提，直接 401），小红书交给自建链路\n- 解析源检测地址改由适配器自己声明，下线站点不用再改两处",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.7.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "4e91106b236a89f10cc438de7b1c7a8a84357a034e8f26b59f830ca7baf3d095",
-  "size": 5325153,
+  "sha256": "475fce028b59dcabd24f7f2fe417416ddf3796c075e78fe4a28223f0bacce73e",
+  "size": 5314789,
   "force": false
 }
