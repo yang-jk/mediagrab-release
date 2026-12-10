@@ -1,7 +1,7 @@
 {
   "versionCode": 22,
   "versionName": "0.3.10",
-  "changelog": "- 修小红书登录：以前一进页面就提示“已登录”直接返回，因为未登录也会下发 web_session；现在改成读页面真实登录态（出现创作中心/退出登录才算登上）\n- 登录页换成官网电脑版（可扫码、可手机号验证码），500dp 大页面，不再用隐藏网页填表\n- 设置页不再把匿名会话显示成“已登录”，改为“更换账号”\n- 下拉菜单恢复 COUI 原组件（不再自造弹层）",
+  "changelog": "- 修小红书解析：登录页与解析 WebView 改用同一串 UA，解析改为轮询等待页面渲染完成，不再一拿不到内容就报“需要登录”（加载超时会单独提示）\n- 设置页下拉菜单换成 COUI 原生弹层（OverlayListPopup + ListPopupColumn）：模糊面板、跟手形变、整列共享遮罩，选中行是主题色文字 + 锁定遮罩，不带对钩\n- 首页去掉“解析通道 / 内置解析 / 用外部重试”：解析统一按设置页里排好、开好的源顺序自动跑完",
   "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.10.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
   "sha256": "33decf56d40fd0b4c1cef1c4944f4c4828d6bbec297e9ab38bec446d758ee5d8",
