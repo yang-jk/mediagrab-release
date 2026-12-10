@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "0.3.11",
-  "changelog": "- 设置页下拉改成 COUI 现成的 OverlayDropdownPreference（coui-preference），不再自己拼弹层；选中行通过官方 dropdownColors 参数改成主题色底 + 主题色文字、去掉尾部对钩\n- 去掉第三方的 io.github.itoseo:coui 依赖\n- 首页去掉“解析通道 / 内置解析 / 用外部重试”，解析统一按设置页的源顺序自动跑\n- 小红书解析：登录页与解析 WebView 使用同一串 UA，解析改为轮询等待页面渲染，失败提示区分“需要登录”和“加载超时”",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.11.apk",
+  "versionCode": 24,
+  "versionName": "0.3.12",
+  "changelog": "- 解析失败时不再只甩一句“解析失败，请稍后重试”：具体哪个解析源、报什么异常（类型 + 信息）会直接显示在首页红字里，方便定位\n- 设置页下拉改用 COUI 现成的 OverlayDropdownPreference（coui-preference），弹层、遮罩、单选互斥全是库行为；选中行只通过官方 dropdownColors 参数改成主题色底 + 主题色文字、去掉尾部对钩\n- 去掉第三方的 io.github.itoseo:coui 依赖\n- 首页去掉“解析通道 / 内置解析 / 用外部重试”，解析统一按设置页的源顺序自动跑\n- 小红书：登录页与解析 WebView 用同一串 UA，解析改为轮询等待页面渲染完成",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.12.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "52cffdaf6715984ffc03ce638c592ca2b3ffcafb4de1e6a0f0698727b1fc837e",
-  "size": 5297765,
+  "sha256": "f0203b5aa44f06d1078bf6c7d551418c6070a5d65ff6c8cac2c5a17311974684",
+  "size": 5298085,
   "force": false
 }
