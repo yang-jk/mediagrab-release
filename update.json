@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "0.3.7",
-  "changelog": "- 修复“关掉的解析源仍参与解析”：解析链不再把未启用的源补回来，开关现在真生效\n- 下线三个实测不可用的源：X · Syndication（请求超时）、X · 直连（x.com 不可达）、Twitter 视频下载器（接口 403）\n- SnapAny 不再接手小红书（网页端仅会员可提，直接 401），小红书交给自建链路\n- 解析源检测地址改由适配器自己声明，下线站点不用再改两处",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.7.apk",
+  "versionCode": 20,
+  "versionName": "0.3.8",
+  "changelog": "- 下拉菜单选中态改成主题色圆角矩形，不再用对钩\n- 小红书登录改成官网电脑版页面（可扫码、可手机号验证码），登上自动返回\n- 去掉之前那套“隐藏网页 + 注入填表”的登录方式（真机上找不到元素，必报错）",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.8.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "475fce028b59dcabd24f7f2fe417416ddf3796c075e78fe4a28223f0bacce73e",
-  "size": 5314789,
+  "sha256": "45e87a34bc3734dfcb32768b41d96feaba0f4759134a34512929f9be56931a13",
+  "size": 5225845,
   "force": false
 }
