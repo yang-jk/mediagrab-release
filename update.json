@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "0.3.2",
+  "versionCode": 15,
+  "versionName": "0.3.3",
   "changelog": "- 设置页下拉菜单改用 COUI 官方 OverlayDropdownPreference，选中态颜色与形状跟随库实现，不再自绘\n- 下载卡片去掉点击时的白色高亮遮罩\n- 点击下载卡片弹出底部面板，按状态提供暂停/继续、重试、重新下载、打开文件、删除\n- 保存位置可改：相册子目录名可自定义（默认 MediaGrab），写入按 Movies/<名> 与 Pictures/<名> 动态生成\n- 「打开文件管理」拆为独立入口",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.2.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.3.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "a688a1ad4c4b8c206a5bf372fd78e88ec61bd68d3baeb42699913203081ea787",
-  "size": 5281125,
+  "sha256": "8415f80ab1bea2cbf4761c0d8a5f4fb6100336d8ef3931ea8c7f4cebd1068a77",
+  "size": 5281177,
   "force": false
 }
