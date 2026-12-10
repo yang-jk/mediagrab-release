@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "0.2.3",
+  "versionCode": 6,
+  "versionName": "0.2.4",
   "changelog": "- 安装包体积从 37MB 降到 4.8MB：开启 R8 代码裁剪与资源压缩\n- 应用内更新源改用 jsDelivr CDN，国内 1 秒可达，不再依赖任何反代\n- 构建完成后自动发布到公开仓库并刷新 CDN 缓存\n- 每次构建结果通过 Server酱 推送到微信，成功与失败都会通知\n- 底栏图标与官方 demo 一致：GridView / Theme / Settings",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.2.3.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.2.4.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "59a7a8a1b806bfc1a6a976c653301ee9a49819b6a74ecee02cca261c308b9a61",
-  "size": 5035949,
+  "sha256": "3c655d112d903d3a9dd38d650651a743c11f259ef6b2de18fa0ebf6b79f21d5e",
+  "size": 5035945,
   "force": false
 }
