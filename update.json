@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "0.3.8",
+  "versionCode": 21,
+  "versionName": "0.3.9",
   "changelog": "- 下拉菜单选中态改成主题色圆角矩形，不再用对钩\n- 小红书登录改成官网电脑版页面（可扫码、可手机号验证码），登上自动返回\n- 去掉之前那套“隐藏网页 + 注入填表”的登录方式（真机上找不到元素，必报错）",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.8.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.3.9.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "45e87a34bc3734dfcb32768b41d96feaba0f4759134a34512929f9be56931a13",
-  "size": 5225845,
+  "sha256": "2673dbc95c6cbcbceec8f2d4a3fe27f4ca3dd0f25c880b47ec5c51ce7fb66af9",
+  "size": 5380171,
   "force": false
 }
