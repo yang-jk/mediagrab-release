@@ -1,10 +1,10 @@
 {
-  "versionCode": 38,
-  "versionName": "0.4.4",
+  "versionCode": 39,
+  "versionName": "0.4.5",
   "changelog": "- UI 整体切换到 COUI-Kit（io.github.itoseo:coui 17.0.0），移除原 suqi8/coui 全部依赖\n- 顶栏、页面骨架、菜单、列表、按钮、输入框、弹窗、底部面板、筛选栏、底栏全部换成 COUI 现成组件，带回窗口级模糊与光斑\n- 导航改用 navigation3，底栏使用 COUI NavigationBar，支持返回手势页间过渡\n- 关于页换成品牌渐变主视觉，更新弹窗与下载进度改用 COUI 弹窗与自绘进度条\n- 侧边竖向滚动条移除（COUI-Kit 未提供），提示信息改用 Toast",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.4.4.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.4.5.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "8c2c786d125fe0fa489237c7e92f7ab9ad0c6e74fbd73ed5f59a76f65c1868fb",
-  "size": 32284727,
+  "sha256": "b56c4ae3f9746f6b86544c857feba5a450c2c4e2704ce11cd299b967146975c7",
+  "size": 32284823,
   "force": false
 }
