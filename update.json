@@ -1,7 +1,7 @@
 {
   "versionCode": 57,
   "versionName": "0.5.13",
-  "changelog": "- 关于页字标按 demo 笔画粗细重做：Segoe UI Semibold 渲染，笔画 14–23px 对齐 demo 的 14–27px，画布 748×183、显示 249×61dp\n- 新增「存储」页：环形占比（已下载 / 缓存 / 可用空间）+ 三条图例，已下载带文件个数；下方独立一行清理缓存\n- 下载设置页只留同时下载数、文件名规则、保存子目录，存储占用挪到新页\n- 清理缓存确认后刷新统计并提示释放大小",
+  "changelog": "- 关于页字标直接用 demo 的原始字标图（663×183，显示 221×61dp），笔画与 demo 完全一致\n- 新增「存储」页：环形占比 + 已下载 / 缓存 / 可用空间三条图例，已下载带文件个数\n- 下载设置页把保存位置并进同一张卡，存储占用与清理缓存挪到存储页\n- 清理缓存后统计立即刷新，并提示释放的大小",
   "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.13.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
   "sha256": "7ca48d017d6b9aa581cf9cd0936397bea3bb06a3af70c4fa17555eb5489c5827",
