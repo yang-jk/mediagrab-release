@@ -1,10 +1,10 @@
 {
-  "versionCode": 51,
-  "versionName": "0.5.7",
-  "changelog": "- 页面骨架换成 COUI 官方 Scaffold：顶栏、分类栏、底栏的模糊改为采样真实滚动内容，不再退化成半透明色块\n- 修复滚动时搜索栏先上去、正文才动：正文留白改为实时读取 Scaffold 实测的顶栏高度，折叠与内容同帧上移\n- 下载页分类栏（ChipTab）移到搜索栏下方常驻吸顶，不再随列表滚走；低版本回退条自带底色\n- 底栏按 demo 重做：常驻组合 + 原地缩放显隐，去掉整体上滑与多余的半透明遮罩；导航栏安全区只由组件自身消费，避免双倍留白\n- 全局边到边 immersive：系统栏透明、关闭 Q+ 的对比度蒙层与分割线；状态栏 / 导航栏图标明暗跟随 App 主题（非系统）\n- 图片与视频预览重做：独立全屏 Activity，支持多图左右横滑、双击与双指缩放、下拉关闭\n- 预览接入金标联盟 SharedView Kit 一镜到底（不支持的机型自动退普通进入），视频进度条改用 COUI 锥光进度条（API 33+）\n- 预览期间的关闭按钮、页码、渐变遮罩按深色图片可读性重做",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.7.apk",
+  "versionCode": 52,
+  "versionName": "0.5.8",
+  "changelog": "- 设置四个二级页按 COUI demo 重排：分组卡片、右侧当前值用主色，去掉下拉箭头与所有解释性小字\n- 下载页：并发数、文件名规则（标题_清晰度）、保存子文件夹、已下载占用、缓存占用与清理\n- 新增存储用量统计：按相册目标目录查询已下载文件总量，缓存仍按图片缓存 + 孤儿分片计算\n- 删掉“打开文件管理”这一项（原本只是拉起一个空的系统根目录）\n- 文件名统一为 标题_清晰度，例：小猫跳舞_1080P.mp4，重名自动补后缀\n- 解析页去掉底部整段说明，账号与检测入口的值改用主色\n- 关于页精简为版本号与检查更新，去掉主视觉、简介与外部链接，更新检查与应用内安装逻辑不变",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.8.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "ed4cfbed24a276ee89d47a832b1aef42ef0bd451e39661f57e3c6128b111d884",
-  "size": 5473682,
+  "sha256": "0ae7d9160c209a66db02ab095bb4f411dd59d9229a9d10438a48c45f06c90d04",
+  "size": 5468702,
   "force": false
 }
