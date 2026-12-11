@@ -1,10 +1,10 @@
 {
-  "versionCode": 58,
-  "versionName": "0.5.14",
-  "changelog": "- 解析链不再被\"只有 HLS 流\"的结果堵死：拿不到可下载文件就继续试下一个源，X 链接尤其明显\n- 解析中可以点「取消」立刻停下；解析中输入框锁定，结果不会再对应旧文本\n- 进度改为「正在用 源名 解析 · 2/5」，能看出在试第几个源\n- 失败不再是一行红字：独立错误卡，可展开看每个源的失败原因，也能指定某个源重试\n- 修掉失败后旧结果残留（返回首页再进结果页会看到上次内容）\n- 冷启动不再自动解析剪贴板里的链接，只回填；从分享进入仍然自动解析\n- 设置·解析按 抖音 / 小红书 / X / 通用 分组：组内有序号与拖拽把手，可单独排优先级\n- 解析源状态收成一个圆点（可用主色、不可用红），未检测不再显示灰字；批量检测移到顶栏\n- 关掉的源整行变灰，行高随字体自适应，不再写死 76dp",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.14.apk",
+  "versionCode": 59,
+  "versionName": "0.5.15",
+  "changelog": "- 应用内更新改为多源回退：jsDelivr 连不上会自动换 gh-proxy、再换 raw，不再一次失败就放弃\n- 下载进度改成已下载大小（如「正在下载 3.2 MB / 9.3 MB」），不再显示百分比——服务端不给总长度时旧版会一直卡在 0%\n- 总长度未知时进度条走不确定动画，不再是空槽\n- 12 秒收不到新数据就判定这条链路断了并换源，不用干等半分钟\n- 下载失败提示带上真实原因（HTTP 码 / 超时），便于判断是不是网络问题",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.15.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "79cc29ce95da735f4e167f0335eac8c1bddc82392cd5472f3d0b0215f78034a2",
-  "size": 9307420,
+  "sha256": "5ec7f687a08a872c5e2a6b35e653f526bb21d16a43736e798d1632b9b54b7f3c",
+  "size": 9309788,
   "force": false
 }
