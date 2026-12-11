@@ -1,10 +1,10 @@
 {
-  "versionCode": 52,
-  "versionName": "0.5.8",
-  "changelog": "- 设置四个二级页按 COUI demo 重排：分组卡片、右侧当前值用主色，去掉下拉箭头与所有解释性小字\n- 下载页：并发数、文件名规则（标题_清晰度）、保存子文件夹、已下载占用、缓存占用与清理\n- 新增存储用量统计：按相册目标目录查询已下载文件总量，缓存仍按图片缓存 + 孤儿分片计算\n- 删掉“打开文件管理”这一项（原本只是拉起一个空的系统根目录）\n- 文件名统一为 标题_清晰度，例：小猫跳舞_1080P.mp4，重名自动补后缀\n- 解析页去掉底部整段说明，账号与检测入口的值改用主色\n- 关于页精简为版本号与检查更新，去掉主视觉、简介与外部链接，更新检查与应用内安装逻辑不变",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.8.apk",
+  "versionCode": 54,
+  "versionName": "0.5.10",
+  "changelog": "- 下载卡片重做：缩略图 64dp、标题单行、状态点 + 一行状态（平台与文件数）、6dp 进度条\n- 下载卡片去掉百分比数字，只在进行中/暂停时显示进度条，完成后不再留空条\n- 失败任务的卡片直接显示失败原因，不再堆叠多行小字\n- 关于页加上 demo 风格的渐变主视觉卡：大圆角、三色渐变、居中应用标记与应用名 + 版本\n- 关于页正文仅保留检查更新一项（版本号已上提到主视觉卡）",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.10.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "0ae7d9160c209a66db02ab095bb4f411dd59d9229a9d10438a48c45f06c90d04",
-  "size": 5468702,
+  "sha256": "9110d7978d4396bb458b8ca0997febc3b53b4bb554f8c8aa170c04f1b35dc6c0",
+  "size": 5471246,
   "force": false
 }
