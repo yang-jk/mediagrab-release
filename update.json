@@ -1,10 +1,10 @@
 {
-  "versionCode": 56,
-  "versionName": "0.5.12",
-  "changelog": "- 关于页字标不再用 TextView：改成同 demo 规格的图片字标（720×183 三倍图、240×61dp、距顶 104dp、细字重 + 淡外发光）\n- 版本号文字保持 demo 的位置与字号：距顶 154dp、16sp、0xD9FFFFFF、sans-serif-medium\n- 上一版用 28sp 文字相比 demo 又小又粗，这次按 demo 字形的实际高度（121px@3x ≈ 40dp）重画\n- 主视觉仍是 demo 的 color 卡视频，素材仅改名",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.12.apk",
+  "versionCode": 57,
+  "versionName": "0.5.13",
+  "changelog": "- 关于页字标按 demo 笔画粗细重做：Segoe UI Semibold 渲染，笔画 14–23px 对齐 demo 的 14–27px，画布 748×183、显示 249×61dp\n- 新增「存储」页：环形占比（已下载 / 缓存 / 可用空间）+ 三条图例，已下载带文件个数；下方独立一行清理缓存\n- 下载设置页只留同时下载数、文件名规则、保存子目录，存储占用挪到新页\n- 清理缓存确认后刷新统计并提示释放大小",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.13.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "b3c4b6d6207d73b37ded873dc31e215f12695cc0e6d908673ae7c2ad96b4b758",
-  "size": 9235712,
+  "sha256": "7ca48d017d6b9aa581cf9cd0936397bea3bb06a3af70c4fa17555eb5489c5827",
+  "size": 9289684,
   "force": false
 }
