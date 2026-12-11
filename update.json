@@ -1,10 +1,10 @@
 {
-  "versionCode": 54,
-  "versionName": "0.5.10",
-  "changelog": "- 下载卡片重做：缩略图 64dp、标题单行、状态点 + 一行状态（平台与文件数）、6dp 进度条\n- 下载卡片去掉百分比数字，只在进行中/暂停时显示进度条，完成后不再留空条\n- 失败任务的卡片直接显示失败原因，不再堆叠多行小字\n- 关于页加上 demo 风格的渐变主视觉卡：大圆角、三色渐变、居中应用标记与应用名 + 版本\n- 关于页正文仅保留检查更新一项（版本号已上提到主视觉卡）",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.10.apk",
+  "versionCode": 55,
+  "versionName": "0.5.11",
+  "changelog": "- 关于页主视觉换成 demo 的 About Hero：color 卡视频动效，素材直接取自 COUI demo，只改名（mg_about_hero.mp4 / mg_about_hero_first / mg_about_hero_last）\n- 卡片按 demo 参数摆放：高 328dp、28dp 大圆角、左右 16dp、上 12dp；播放结束或切后台自动落到末帧\n- 卡内文字改为应用名 + 版本号（demo 原位置是 ColorOS 字标与库版本号）\n- 下载卡片保持单行状态与 6dp 进度条，不再显示百分比",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.11.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "9110d7978d4396bb458b8ca0997febc3b53b4bb554f8c8aa170c04f1b35dc6c0",
-  "size": 5471246,
+  "sha256": "ba0a97fc6547dbf919166ce4ca5f72564f49114dece3632b941e71a8139e641f",
+  "size": 9206932,
   "force": false
 }
