@@ -1,15 +1,15 @@
 {
-  "versionCode": 60,
-  "versionName": "0.5.16",
-  "changelog": "- 更新下载支持断点续传：换个下载源不会从头再来，已下的字节直接接上\n- 三条链路一起下发（gh-proxy / jsDelivr / raw），清单里同时给出 apkUrl 与 apkUrls，一条不通自动换下一条\n- 10 秒还下不到 80KB 就判定该源不可用并换源，不再让一个龟速节点耗掉整次更新\n- 进度显示已下载大小 + 总大小 + 实时速度，慢的时候也能看出在动\n- 总长度未知时进度条走不确定动画，不再是停在 0 的空槽\n- 失败提示带上真实原因（HTTP 码 / 超时 / 校验失败）",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.16.apk",
+  "versionCode": 61,
+  "versionName": "0.5.17",
+  "changelog": "- 修掉更新进度反复横跳：换源不再清空重下，已下好的字节用 Range 接着续\n- 下载源回整包（不愿续传）时不再把进度抹回 0，直接换下一条线路\n- 三条链路同时下发（gh-proxy / jsDelivr / raw），一条不通自动换下一条\n- 10 秒还下不到 80KB 就判定该源不可用；换线时进度条走流动动画，并显示「正在切换下载线路…」\n- 进度显示已下载大小 + 总大小 + 实时速度，慢的时候也能看出在动\n- 总长度未知时进度条走不确定动画，不再是停在 0 的空槽\n- 失败提示带真实原因（HTTP 码 / 超时 / 校验失败）",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.17.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.16.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.16.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.16.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.17.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.17.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.17.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "905fd27199fd08dbf226e23f33fa717310b22a2625b0799d2e1a24aa45d8687c",
-  "size": 9311384,
+  "sha256": "363d15e2ff23da2892dbd84d65ce30d38317f6e7092d4689b014a38cca547e72",
+  "size": 9312704,
   "force": false
 }
