@@ -1,10 +1,10 @@
 {
-  "versionCode": 50,
-  "versionName": "0.5.6",
-  "changelog": "- 下载页搜索按 COUI 官方 demo 首页重做：搜索胶囊常驻在大标题下方，滚动时随顶栏收起并吸顶\n- 修复搜索胶囊点击展不开：展开目标改由宿主持有（rememberCouiSearchBarState(searching)），组件只回调 onExpandedChange\n- 搜索展开时返回键收起并清空查询、隐藏键盘；输入即时过滤且列表回到顶部，键盘搜索键收起键盘\n- 搜索胶囊改用顶栏自身的渐进模糊源（LocalCouiToolbarBackdrop），不再采样整页正文\n- 清理 COUI 依赖坐标：移除 suqi8 KMP 残留条目与 settings.gradle.kts 的本地源码替换，统一走 Maven Central 的 io.github.itoseo:coui 17.0.0\n- .gitignore 忽略参考源码快照 COUI-Kit-main/",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.6.apk",
+  "versionCode": 51,
+  "versionName": "0.5.7",
+  "changelog": "- 页面骨架换成 COUI 官方 Scaffold：顶栏、分类栏、底栏的模糊改为采样真实滚动内容，不再退化成半透明色块\n- 修复滚动时搜索栏先上去、正文才动：正文留白改为实时读取 Scaffold 实测的顶栏高度，折叠与内容同帧上移\n- 下载页分类栏（ChipTab）移到搜索栏下方常驻吸顶，不再随列表滚走；低版本回退条自带底色\n- 底栏按 demo 重做：常驻组合 + 原地缩放显隐，去掉整体上滑与多余的半透明遮罩；导航栏安全区只由组件自身消费，避免双倍留白\n- 全局边到边 immersive：系统栏透明、关闭 Q+ 的对比度蒙层与分割线；状态栏 / 导航栏图标明暗跟随 App 主题（非系统）\n- 图片与视频预览重做：独立全屏 Activity，支持多图左右横滑、双击与双指缩放、下拉关闭\n- 预览接入金标联盟 SharedView Kit 一镜到底（不支持的机型自动退普通进入），视频进度条改用 COUI 锥光进度条（API 33+）\n- 预览期间的关闭按钮、页码、渐变遮罩按深色图片可读性重做",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.7.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "f71fac3e6fbe65c77c571b538a1dc201a351ec6fe612511f3bdfa56c4f4f81c8",
-  "size": 5370218,
+  "sha256": "ed4cfbed24a276ee89d47a832b1aef42ef0bd451e39661f57e3c6128b111d884",
+  "size": 5473682,
   "force": false
 }
