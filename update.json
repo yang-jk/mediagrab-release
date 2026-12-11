@@ -1,10 +1,10 @@
 {
-  "versionCode": 55,
-  "versionName": "0.5.11",
-  "changelog": "- 关于页主视觉换成 demo 的 About Hero：color 卡视频动效，素材直接取自 COUI demo，只改名（mg_about_hero.mp4 / mg_about_hero_first / mg_about_hero_last）\n- 卡片按 demo 参数摆放：高 328dp、28dp 大圆角、左右 16dp、上 12dp；播放结束或切后台自动落到末帧\n- 卡内文字改为应用名 + 版本号（demo 原位置是 ColorOS 字标与库版本号）\n- 下载卡片保持单行状态与 6dp 进度条，不再显示百分比",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.11.apk",
+  "versionCode": 56,
+  "versionName": "0.5.12",
+  "changelog": "- 关于页字标不再用 TextView：改成同 demo 规格的图片字标（720×183 三倍图、240×61dp、距顶 104dp、细字重 + 淡外发光）\n- 版本号文字保持 demo 的位置与字号：距顶 154dp、16sp、0xD9FFFFFF、sans-serif-medium\n- 上一版用 28sp 文字相比 demo 又小又粗，这次按 demo 字形的实际高度（121px@3x ≈ 40dp）重画\n- 主视觉仍是 demo 的 color 卡视频，素材仅改名",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.12.apk",
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "ba0a97fc6547dbf919166ce4ca5f72564f49114dece3632b941e71a8139e641f",
-  "size": 9206932,
+  "sha256": "b3c4b6d6207d73b37ded873dc31e215f12695cc0e6d908673ae7c2ad96b4b758",
+  "size": 9235712,
   "force": false
 }
