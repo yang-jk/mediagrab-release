@@ -1,15 +1,15 @@
 {
-  "versionCode": 89,
-  "versionName": "0.5.45",
-  "changelog": "- 首页玻璃面板浅色模式不再发灰：背景源加入柔和的氛围渐变，玻璃能折射出颜色，观感对齐 COUI demo；浅色材质改回官方默认，深色与轮廓光保持原样\n- 结果页视频分段选择器改用 COUI demo 的透明模糊玻璃模式（带轮廓光与聚光），不再是普通填色\n- 结果页顶栏标题折叠时锁定文字排版，只缩放字号不再逐帧重排省略号，长标题不再忽大忽小、文字增减跳变\n- X2Twitter / SaveTwitter 从直链解析真实宽高，竖向视频预览不再被拉成横向；每个视频关联各自封面，不再共用一张\n- 同一条推文里的多个视频按画质自动重新分组，SaveTwitter / X2Twitter 也能拆出全部视频",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.45.apk",
+  "versionCode": 90,
+  "versionName": "0.5.46",
+  "changelog": "- 移除浅色模式首页的氛围渐变背景，恢复纯净底色\n- 修复 X2Twitter / SaveTwitter 把「下载封面图」按钮误当成视频的问题，现在只收录真正的视频直链\n- TwitterXZ 补上封面：按视频 ID 匹配缩略图，预览不再空白；并从直链解析真实宽高，竖向视频比例更稳\n- 新增 Cobalt（cobalt.tools）与 GreenVideo（greenvideo.cc）两个网页解析源，作为通用兜底排在专属源之后\n- 说明：Cobalt / GreenVideo 走内置网页通道，站点有人机校验时可能需要稍候或重试，属实验性兜底，不影响 FxTwitter 等主力源",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.46.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.45.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.45.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.45.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.46.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.46.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.46.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "b4d3ff333bd7a2ca2cbb5bfb7b94ed63106d7e2d4b8096ca355eb3d3dbcde3f0",
-  "size": 9329667,
+  "sha256": "ca9927e755fe8b12360154d70566250e36a215586ef5ac7f624027b152894d87",
+  "size": 9338699,
   "force": false
 }
