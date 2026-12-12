@@ -1,15 +1,15 @@
 {
-  "versionCode": 77,
-  "versionName": "0.5.33",
-  "changelog": "- 结果页的封面和信息行改为水平居中\n- 有多个视频时，视频切换移到页面最上方，在封面上面",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.33.apk",
+  "versionCode": 78,
+  "versionName": "0.5.34",
+  "changelog": "- 有多个视频时，视频切换栏固定在顶栏下方，页面滚动时不会跟着滚走",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.34.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.33.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.33.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.33.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.34.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.34.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.34.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "0716bf7442bf7bf52be8a8401591e90160374ab81f24c2c9acdb809d77bb68f0",
-  "size": 9274667,
+  "sha256": "d460c64b2bbcb041f32d0a0052887f8c489dae2e849116c30d2d4936a1c302cf",
+  "size": 9251455,
   "force": false
 }
