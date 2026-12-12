@@ -1,15 +1,15 @@
 {
-  "versionCode": 92,
-  "versionName": "0.5.48",
-  "changelog": "- 修复结果页下载按钮大概率点不动/无反应：去掉下载按钮的玻璃背景层（该层会拦截触摸），改回实心主按钮，点击稳定响应；首页解析按钮同款实心样式",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.48.apk",
+  "versionCode": 93,
+  "versionName": "0.5.49",
+  "changelog": "- 结果页下载按钮保留玻璃材质并修复点击：改用脚手架铺满正文视口的不透明采样源（与分段选择器同源），不再拿滚动列表自身当背景源，玻璃按钮点击稳定响应",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.49.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.48.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.48.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.48.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.49.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.49.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.49.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "c439c62dcf3126107999ce416f43ee77131ced26ee97426d73696da1ba431a3a",
-  "size": 9334239,
+  "sha256": "07c8de0d1465eb29ec7aab3586ebdebb0b5506602d795edd778e6f5c8a49a82f",
+  "size": 9338479,
   "force": false
 }
