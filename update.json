@@ -1,15 +1,15 @@
 {
-  "versionCode": 84,
-  "versionName": "0.5.40",
-  "changelog": "- 侧滑删除改为点一下删除图标就直接删除，不再需要先变成对勾再点第二次",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.40.apk",
+  "versionCode": 85,
+  "versionName": "0.5.41",
+  "changelog": "- COUI-Kit 升到 17.0.1，图标换成 Lucide，彻底移除 Material 图标依赖\n- 下载与更新进度条改用 COUI 进度条，去掉来回滚动的不定进度条\n- 结果页顶栏模糊延伸到分段选择器，标题随滚动收起，不再有硬边\n- 结果页下载条与首页输入卡改成玻璃材质\n- 预览页拖动进度条不再回跳，播放在缓冲时也不再顿一下",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.41.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.40.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.40.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.40.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.41.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.41.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.41.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "76fb3e07079680af47adfa0e55e5d2e7836f8425090aec83322b5dc47f5206c2",
-  "size": 9278543,
+  "sha256": "8eaff43770ae8c8dfd7379d402a345c784b5bc92ce7bd5d08cf53b231d544884",
+  "size": 9309843,
   "force": false
 }
