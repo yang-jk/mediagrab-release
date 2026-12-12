@@ -1,15 +1,15 @@
 {
-  "versionCode": 80,
-  "versionName": "0.5.36",
-  "changelog": "- X（FxTwitter）的各档清晰度按每一档的真实分辨率标注，不再全部显示成同一个分辨率",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.36.apk",
+  "versionCode": 81,
+  "versionName": "0.5.37",
+  "changelog": "- 灵析助手、Ucmao、SnapAny 解析出的视频改为显示真实分辨率（如 720p、2160p），不再显示内部来源名或笼统的「原始清晰度」\n- 上述来源解析时会顺带读出视频文件大小，下载按钮上会显示总大小",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.37.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.36.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.36.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.36.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.37.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.37.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.37.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "b39564e54a724a6e5973d1f87d6bef802b2c13a1d8ebc3d33b8772cb0ea2f717",
-  "size": 9274455,
+  "sha256": "55326fa8820a6d860e73dccdcdef612f592ccb059afe94351bb8d74582c22cd4",
+  "size": 9280743,
   "force": false
 }
