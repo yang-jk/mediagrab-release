@@ -1,15 +1,15 @@
 {
-  "versionCode": 61,
-  "versionName": "0.5.17",
-  "changelog": "- 修掉更新进度反复横跳：换源不再清空重下，已下好的字节用 Range 接着续\n- 下载源回整包（不愿续传）时不再把进度抹回 0，直接换下一条线路\n- 三条链路同时下发（gh-proxy / jsDelivr / raw），一条不通自动换下一条\n- 10 秒还下不到 80KB 就判定该源不可用；换线时进度条走流动动画，并显示「正在切换下载线路…」\n- 进度显示已下载大小 + 总大小 + 实时速度，慢的时候也能看出在动\n- 总长度未知时进度条走不确定动画，不再是停在 0 的空槽\n- 失败提示带真实原因（HTTP 码 / 超时 / 校验失败）",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.17.apk",
+  "versionCode": 62,
+  "versionName": "0.5.18",
+  "changelog": "- 修掉灵析助手、Ucmao 的「检测」误报失败：原来拿 GET 去打只接受 POST 的接口（一个 404、一个 405），现在探测站点首页\n- 批量检测改成并发，9 个源一次出结果，顶栏按进度显示 x/9\n- 顶栏「检测」换成 COUI 胶囊按钮，文字、按压形变、轮廓光与其他页面统一\n- 设置·解析页不再跳变：等顺序与开关都从本地读回来再淡入，不会先闪一版默认值\n- 拖动排序时其它行有让位动画，开关变灰、状态点变色都带过渡\n- 序号只数真正启用的源，关掉的显示「–」；界面上的 1、2、3 就是实际解析顺序\n- 修掉失败页「换个源重试」被默认注册顺序覆盖的问题，现在跟随设置里的排序",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.18.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.17.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.17.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.17.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.18.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.18.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.18.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "363d15e2ff23da2892dbd84d65ce30d38317f6e7092d4689b014a38cca547e72",
-  "size": 9312704,
+  "sha256": "4feeb768062350049d0991efd5da8cfb6197d988ed1ac6f50ff66c964e813dd3",
+  "size": 9236756,
   "force": false
 }
