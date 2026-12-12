@@ -1,15 +1,15 @@
 {
-  "versionCode": 72,
-  "versionName": "0.5.28",
-  "changelog": "- 预览页的播放暂停按钮从画面正中移到左下角，和进度条排在同一行\n- 「清理缓存」现在也会删掉已下载完的更新安装包，以及相册里下载中断留下的未完成记录\n- 存储页的「已下载」不再把未完成的记录算进文件数",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.28.apk",
+  "versionCode": 73,
+  "versionName": "0.5.29",
+  "changelog": "- 结果页顶部的大标题改为显示解析出来的内容标题，不再固定写「解析结果」\n- 内容标题不再在封面下方重复出现；作者名单独一行，过长时末尾省略",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.29.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.28.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.28.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.28.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.29.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.29.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.29.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "f542fbae7276c17d17ccfe0d5d081a3624f33fc05af825cc085411b10d192a0a",
-  "size": 9270119,
+  "sha256": "3cf062c2a3eb22beaf559b6f3f7d32ec293a09c7ad280cce94e3f6598ca2d388",
+  "size": 9269415,
   "force": false
 }
