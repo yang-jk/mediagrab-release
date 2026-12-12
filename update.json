@@ -1,15 +1,15 @@
 {
-  "versionCode": 85,
-  "versionName": "0.5.41",
-  "changelog": "- COUI-Kit 升到 17.0.1，图标换成 Lucide，彻底移除 Material 图标依赖\n- 下载与更新进度条改用 COUI 进度条，去掉来回滚动的不定进度条\n- 结果页顶栏模糊延伸到分段选择器，标题随滚动收起，不再有硬边\n- 结果页下载条与首页输入卡改成玻璃材质\n- 预览页拖动进度条不再回跳，播放在缓冲时也不再顿一下",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.41.apk",
+  "versionCode": 86,
+  "versionName": "0.5.42",
+  "changelog": "- X 平台新增 X2Twitter 解析源，与 SaveTwitter 同源，直连 video.twimg.com\n- X 平台新增 TwitterXZ 解析源，一次返回 1080p 到 270p 多档直链\n- FxTwitter 超时从 20s 收到 9s，启动时预先握手，解析慢时更快让给下一个源\n- 顶栏标题缩放改到测速阶段读偏移并加缓动，收起时补惯性吸附，不再一顿一顿",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.42.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.41.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.41.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.41.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.42.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.42.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.42.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "8eaff43770ae8c8dfd7379d402a345c784b5bc92ce7bd5d08cf53b231d544884",
-  "size": 9309843,
+  "sha256": "36992f38c8f9675b871f8c46befc48776c8565d6d987af56b451ecc2df23b7a0",
+  "size": 9316379,
   "force": false
 }
