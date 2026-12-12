@@ -1,15 +1,15 @@
 {
-  "versionCode": 62,
-  "versionName": "0.5.18",
-  "changelog": "- 修掉灵析助手、Ucmao 的「检测」误报失败：原来拿 GET 去打只接受 POST 的接口（一个 404、一个 405），现在探测站点首页\n- 批量检测改成并发，9 个源一次出结果，顶栏按进度显示 x/9\n- 顶栏「检测」换成 COUI 胶囊按钮，文字、按压形变、轮廓光与其他页面统一\n- 设置·解析页不再跳变：等顺序与开关都从本地读回来再淡入，不会先闪一版默认值\n- 拖动排序时其它行有让位动画，开关变灰、状态点变色都带过渡\n- 序号只数真正启用的源，关掉的显示「–」；界面上的 1、2、3 就是实际解析顺序\n- 修掉失败页「换个源重试」被默认注册顺序覆盖的问题，现在跟随设置里的排序",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.18.apk",
+  "versionCode": 63,
+  "versionName": "0.5.19",
+  "changelog": "- 下载页的侧滑删除重做：手指把任务往左滑会露出删除按钮，滑到底松手直接删除；只滑出一半时，点一下变成对勾，再点一次才删除\n- 结果页底部的悬浮操作栏不再显示用不了的图标：没有视频时不显示清晰度，没有图片时不显示全选\n- 小红书笔记带多张图片或动图时，改为按图片解析，每张动图都带自己的动态链接（需要本地解析成功才会生效）",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.19.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.18.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.18.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.18.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.19.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.19.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.19.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "4feeb768062350049d0991efd5da8cfb6197d988ed1ac6f50ff66c964e813dd3",
-  "size": 9236756,
+  "sha256": "08581d2ee6cc9d7859a6072114a3bde46c3f0fc75912d5ab18365ecc6f1e6659",
+  "size": 9272356,
   "force": false
 }
