@@ -1,15 +1,15 @@
 {
-  "versionCode": 65,
-  "versionName": "0.5.21",
-  "changelog": "- 结果页按内容类型分样式：单个视频的封面按视频比例放大；纯图文直接显示图片网格；没有内容时显示说明卡片和返回重新解析按钮\n- 下载按钮改为固定在屏幕最底部的带文字按钮，例如「下载视频 · 33.0 MB」「下载 3 张图片」，内容在它上方滚动不被遮挡\n- 清晰度改为标题下方的一排按钮，默认选最高一档；全选移到「图片」标题行右侧\n- 去掉结果页原来的底部悬浮操作栏",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.21.apk",
+  "versionCode": 66,
+  "versionName": "0.5.22",
+  "changelog": "- 一条内容里有多个视频时（例如 X 的多视频推文），结果页可以用「视频 1｜视频 2」切换预览，每个视频各自选择清晰度\n- 多个视频时点一次下载会把它们一起下载，文件名自动加上序号",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.22.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.21.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.21.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.21.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.22.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.22.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.22.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "51a99e4912508a3ceb83b80beff3fd75506406c80cfcbd1764b8987003590502",
-  "size": 9262804,
+  "sha256": "97a3d8cd5df72b73674addb08fea2a0e9139d5dc0a0f1a258920125ed36a9f82",
+  "size": 9267148,
   "force": false
 }
