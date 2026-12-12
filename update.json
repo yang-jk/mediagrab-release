@@ -1,15 +1,15 @@
 {
-  "versionCode": 71,
-  "versionName": "0.5.27",
-  "changelog": "- 一条内容里有多个视频时，点封面预览按「视频 1｜视频 2」逐个切换，不再把同一视频的不同清晰度当成多个视频\n- SnapAny 解析出多个视频时，按不同视频分别列出\n- 结果页的来源和数量信息改为一行文字，去掉大小不一的小标签\n- 「视频」「清晰度」两个选择器上方加说明文字；「动图将保存为动态照片」移到图片卡片下方",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.27.apk",
+  "versionCode": 72,
+  "versionName": "0.5.28",
+  "changelog": "- 预览页的播放暂停按钮从画面正中移到左下角，和进度条排在同一行\n- 「清理缓存」现在也会删掉已下载完的更新安装包，以及相册里下载中断留下的未完成记录\n- 存储页的「已下载」不再把未完成的记录算进文件数",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.28.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.27.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.27.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.27.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.28.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.28.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.28.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "9b91b2c7211a95931cbb04a6b9dbb219901a0d8753640188fcd9f0d89fca55b8",
-  "size": 9268059,
+  "sha256": "f542fbae7276c17d17ccfe0d5d081a3624f33fc05af825cc085411b10d192a0a",
+  "size": 9270119,
   "force": false
 }
