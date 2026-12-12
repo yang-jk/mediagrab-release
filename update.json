@@ -1,15 +1,15 @@
 {
-  "versionCode": 66,
-  "versionName": "0.5.22",
-  "changelog": "- 一条内容里有多个视频时（例如 X 的多视频推文），结果页可以用「视频 1｜视频 2」切换预览，每个视频各自选择清晰度\n- 多个视频时点一次下载会把它们一起下载，文件名自动加上序号",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.22.apk",
+  "versionCode": 67,
+  "versionName": "0.5.23",
+  "changelog": "- 修复结果页内容不显示的问题：0.5.21 和 0.5.22 里标题、封面和图片网格是空白的，只剩底部下载按钮\n- 底部下载按钮改为纯色底，不再叠在内容上做模糊效果",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.23.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.22.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.22.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.22.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.23.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.23.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.23.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "97a3d8cd5df72b73674addb08fea2a0e9139d5dc0a0f1a258920125ed36a9f82",
-  "size": 9267148,
+  "sha256": "e9d8a0681c4aa82ed9a9761c5a6fbc0d7b2fad236bc6107d769b82fe4fa7efd8",
+  "size": 9267104,
   "force": false
 }
