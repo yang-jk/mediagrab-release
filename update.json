@@ -1,15 +1,15 @@
 {
-  "versionCode": 69,
-  "versionName": "0.5.25",
-  "changelog": "- 预览页的返回按钮和播放暂停按钮改用 COUI 样式，与其他页面保持一致\n- 预览动图或视频时，滑到别的页会暂停，滑回来会接着播放，按钮图标与实际状态一致",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.25.apk",
+  "versionCode": 70,
+  "versionName": "0.5.26",
+  "changelog": "- 预览页按 COUI-Kit 规范重做：翻页内容作为背景采样源，返回按钮和播放暂停按钮与它平级放置，按钮能正确取到身后的画面做模糊\n- 预览页下拉关闭时整个画面一起变淡",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.26.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.25.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.25.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.25.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.26.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.26.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.26.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "8fdb21baf3c64d6c85f9c3a2c9c09ccb05eef23e8ab02799c6882180b1d4db29",
-  "size": 9265635,
+  "sha256": "483ba2b66fdf03facb8f8fda0b3ca3d842e0296b80dd9e4c4207d427708aba4b",
+  "size": 9267683,
   "force": false
 }
