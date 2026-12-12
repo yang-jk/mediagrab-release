@@ -1,15 +1,15 @@
 {
-  "versionCode": 90,
-  "versionName": "0.5.46",
-  "changelog": "- 移除浅色模式首页的氛围渐变背景，恢复纯净底色\n- 修复 X2Twitter / SaveTwitter 把「下载封面图」按钮误当成视频的问题，现在只收录真正的视频直链\n- TwitterXZ 补上封面：按视频 ID 匹配缩略图，预览不再空白；并从直链解析真实宽高，竖向视频比例更稳\n- 新增 Cobalt（cobalt.tools）与 GreenVideo（greenvideo.cc）两个网页解析源，作为通用兜底排在专属源之后\n- 说明：Cobalt / GreenVideo 走内置网页通道，站点有人机校验时可能需要稍候或重试，属实验性兜底，不影响 FxTwitter 等主力源",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.46.apk",
+  "versionCode": 91,
+  "versionName": "0.5.47",
+  "changelog": "- 浅色模式首页玻璃面板恢复加复合背景前的浅色材质（更通透的浅灰），背景保持纯净底色，深色模式与光效不变",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.47.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.46.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.46.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.46.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.47.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.47.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.47.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "ca9927e755fe8b12360154d70566250e36a215586ef5ac7f624027b152894d87",
-  "size": 9338699,
+  "sha256": "e8801164f5c12870fd9ba6d74ea4ec1165d547fcb056525d4acaaf20cb281630",
+  "size": 9338615,
   "force": false
 }
