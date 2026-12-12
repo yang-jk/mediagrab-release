@@ -1,15 +1,15 @@
 {
-  "versionCode": 83,
-  "versionName": "0.5.39",
-  "changelog": "- 平台专属的解析源现在固定排在通用解析源前面：X 链接一定先试 X · FxTwitter，失败才轮到 SnapAny、SaveTwitter、灵析助手\n- 各组内部的先后顺序不变，仍按设置页里排好的来",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.39.apk",
+  "versionCode": 84,
+  "versionName": "0.5.40",
+  "changelog": "- 侧滑删除改为点一下删除图标就直接删除，不再需要先变成对勾再点第二次",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.40.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.39.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.39.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.39.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.40.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.40.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.40.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "c471b0e5e92dd962518678dc599a2d1618018df7301dd961a6b748ff6d5cea15",
-  "size": 9281511,
+  "sha256": "76fb3e07079680af47adfa0e55e5d2e7836f8425090aec83322b5dc47f5206c2",
+  "size": 9278543,
   "force": false
 }
