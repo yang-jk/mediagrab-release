@@ -1,15 +1,15 @@
 {
-  "versionCode": 64,
-  "versionName": "0.5.20",
-  "changelog": "- 下载页侧滑删除的细节对齐 COUI 示例：左滑露出的距离改为固定长度，不再随任务卡片高度变化；卡片圆角和确认对勾图标与示例一致",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.20.apk",
+  "versionCode": 65,
+  "versionName": "0.5.21",
+  "changelog": "- 结果页按内容类型分样式：单个视频的封面按视频比例放大；纯图文直接显示图片网格；没有内容时显示说明卡片和返回重新解析按钮\n- 下载按钮改为固定在屏幕最底部的带文字按钮，例如「下载视频 · 33.0 MB」「下载 3 张图片」，内容在它上方滚动不被遮挡\n- 清晰度改为标题下方的一排按钮，默认选最高一档；全选移到「图片」标题行右侧\n- 去掉结果页原来的底部悬浮操作栏",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.21.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.20.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.20.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.20.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.21.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.21.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.21.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "f0e0ac0867d5f3c4d2b59542796d505205ba9a3d239a7f49e776e87ae7938dd1",
-  "size": 9272472,
+  "sha256": "51a99e4912508a3ceb83b80beff3fd75506406c80cfcbd1764b8987003590502",
+  "size": 9262804,
   "force": false
 }
