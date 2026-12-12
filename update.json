@@ -1,15 +1,15 @@
 {
-  "versionCode": 91,
-  "versionName": "0.5.47",
-  "changelog": "- 浅色模式首页玻璃面板恢复加复合背景前的浅色材质（更通透的浅灰），背景保持纯净底色，深色模式与光效不变",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.47.apk",
+  "versionCode": 92,
+  "versionName": "0.5.48",
+  "changelog": "- 修复结果页下载按钮大概率点不动/无反应：去掉下载按钮的玻璃背景层（该层会拦截触摸），改回实心主按钮，点击稳定响应；首页解析按钮同款实心样式",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.48.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.47.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.47.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.47.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.48.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.48.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.48.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "e8801164f5c12870fd9ba6d74ea4ec1165d547fcb056525d4acaaf20cb281630",
-  "size": 9338615,
+  "sha256": "c439c62dcf3126107999ce416f43ee77131ced26ee97426d73696da1ba431a3a",
+  "size": 9334239,
   "force": false
 }
