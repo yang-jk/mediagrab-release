@@ -1,15 +1,15 @@
 {
-  "versionCode": 73,
-  "versionName": "0.5.29",
-  "changelog": "- 结果页顶部的大标题改为显示解析出来的内容标题，不再固定写「解析结果」\n- 内容标题不再在封面下方重复出现；作者名单独一行，过长时末尾省略",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.29.apk",
+  "versionCode": 74,
+  "versionName": "0.5.30",
+  "changelog": "- 结果页顶部的标题改为最多显示两行，字号调小，较长的内容标题不再只剩一行带省略号\n- 上滑收起顶栏后，标题同样保留两行",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.30.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.29.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.29.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.29.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.30.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.30.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.30.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "3cf062c2a3eb22beaf559b6f3f7d32ec293a09c7ad280cce94e3f6598ca2d388",
-  "size": 9269415,
+  "sha256": "d3389b812a26895c4968beaaa82c950489f800f61e5832205d19b4e74a2a6519",
+  "size": 9270239,
   "force": false
 }
