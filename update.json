@@ -1,15 +1,15 @@
 {
-  "versionCode": 87,
-  "versionName": "0.5.43",
-  "changelog": "- 新增「析流」解析源，X / 抖音 / 小红书都走同一条链，结果是官方 CDN 直链\n- 析流解析完成后把站点今日剩余额度带进结果页，和网页显示一致\n- 首页玻璃面板在浅色模式下调亮，深色模式与轮廓光保持原样",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.43.apk",
+  "versionCode": 88,
+  "versionName": "0.5.44",
+  "changelog": "- 结果页顶栏标题折叠改成 COUI 原版算法：字号按密度换算的 collapsedScale 连续缩放，带返回按钮时走同一条弧线轨迹，不再忽大忽小\n- 同一条推文里的多个视频按画质列表自动重新分组，SaveTwitter / X2Twitter 也能拆出全部视频\n- 其余解析、下载、玻璃面板逻辑不变",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.44.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.43.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.43.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.43.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.44.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.44.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.44.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "0c01837d8b9e5cd9167d797a372a0f93a07518fc7851cdfe96ba82662e34f87e",
-  "size": 9321783,
+  "sha256": "b463ac7eff823650b300e4973ebffbe48db63727af10f32e7615888136b76120",
+  "size": 9322383,
   "force": false
 }
