@@ -1,15 +1,15 @@
 {
-  "versionCode": 67,
-  "versionName": "0.5.23",
-  "changelog": "- 修复结果页内容不显示的问题：0.5.21 和 0.5.22 里标题、封面和图片网格是空白的，只剩底部下载按钮\n- 底部下载按钮改为纯色底，不再叠在内容上做模糊效果",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.23.apk",
+  "versionCode": 68,
+  "versionName": "0.5.24",
+  "changelog": "- 修复解析结果页向上滑动时闪退的问题\n- 更新下载改为多条线路同时连接，用最快响应的那条，不再长时间停在 0 B；连接期间显示「正在连接下载线路…」\n- 只有一个视频的结果页不再把封面多算成一张图片\n- 移除未使用的依赖，缩小安装包体积",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.24.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.23.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.23.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.23.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.24.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.24.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.24.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "e9d8a0681c4aa82ed9a9761c5a6fbc0d7b2fad236bc6107d769b82fe4fa7efd8",
-  "size": 9267104,
+  "sha256": "a01356b55f93b1f7728812b669bfbec97aae4791c55ba75a890d013eb1944026",
+  "size": 9265183,
   "force": false
 }
