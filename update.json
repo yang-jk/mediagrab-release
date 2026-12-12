@@ -1,15 +1,15 @@
 {
-  "versionCode": 68,
-  "versionName": "0.5.24",
-  "changelog": "- 修复解析结果页向上滑动时闪退的问题\n- 更新下载改为多条线路同时连接，用最快响应的那条，不再长时间停在 0 B；连接期间显示「正在连接下载线路…」\n- 只有一个视频的结果页不再把封面多算成一张图片\n- 移除未使用的依赖，缩小安装包体积",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.24.apk",
+  "versionCode": 69,
+  "versionName": "0.5.25",
+  "changelog": "- 预览页的返回按钮和播放暂停按钮改用 COUI 样式，与其他页面保持一致\n- 预览动图或视频时，滑到别的页会暂停，滑回来会接着播放，按钮图标与实际状态一致",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.25.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.24.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.24.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.24.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.25.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.25.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.25.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "a01356b55f93b1f7728812b669bfbec97aae4791c55ba75a890d013eb1944026",
-  "size": 9265183,
+  "sha256": "8fdb21baf3c64d6c85f9c3a2c9c09ccb05eef23e8ab02799c6882180b1d4db29",
+  "size": 9265635,
   "force": false
 }
