@@ -1,15 +1,15 @@
 {
-  "versionCode": 88,
-  "versionName": "0.5.44",
-  "changelog": "- 结果页顶栏标题折叠改成 COUI 原版算法：字号按密度换算的 collapsedScale 连续缩放，带返回按钮时走同一条弧线轨迹，不再忽大忽小\n- 同一条推文里的多个视频按画质列表自动重新分组，SaveTwitter / X2Twitter 也能拆出全部视频\n- 其余解析、下载、玻璃面板逻辑不变",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.44.apk",
+  "versionCode": 89,
+  "versionName": "0.5.45",
+  "changelog": "- 首页玻璃面板浅色模式不再发灰：背景源加入柔和的氛围渐变，玻璃能折射出颜色，观感对齐 COUI demo；浅色材质改回官方默认，深色与轮廓光保持原样\n- 结果页视频分段选择器改用 COUI demo 的透明模糊玻璃模式（带轮廓光与聚光），不再是普通填色\n- 结果页顶栏标题折叠时锁定文字排版，只缩放字号不再逐帧重排省略号，长标题不再忽大忽小、文字增减跳变\n- X2Twitter / SaveTwitter 从直链解析真实宽高，竖向视频预览不再被拉成横向；每个视频关联各自封面，不再共用一张\n- 同一条推文里的多个视频按画质自动重新分组，SaveTwitter / X2Twitter 也能拆出全部视频",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.45.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.44.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.44.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.44.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.45.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.45.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.45.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "b463ac7eff823650b300e4973ebffbe48db63727af10f32e7615888136b76120",
-  "size": 9322383,
+  "sha256": "b4d3ff333bd7a2ca2cbb5bfb7b94ed63106d7e2d4b8096ca355eb3d3dbcde3f0",
+  "size": 9329667,
   "force": false
 }
