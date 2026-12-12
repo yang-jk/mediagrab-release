@@ -1,15 +1,15 @@
 {
-  "versionCode": 79,
-  "versionName": "0.5.35",
-  "changelog": "- 结果页标题改回一行显示\n- 视频切换栏换回分段选择器样式，仍然固定在顶栏下方",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.35.apk",
+  "versionCode": 80,
+  "versionName": "0.5.36",
+  "changelog": "- X（FxTwitter）的各档清晰度按每一档的真实分辨率标注，不再全部显示成同一个分辨率",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.36.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.35.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.35.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.35.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.36.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.36.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.36.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "064280c77aaf417241d726ca1beb969b322aaa2093875977c99bdd41480c9d27",
-  "size": 9274287,
+  "sha256": "b39564e54a724a6e5973d1f87d6bef802b2c13a1d8ebc3d33b8772cb0ea2f717",
+  "size": 9274455,
   "force": false
 }
