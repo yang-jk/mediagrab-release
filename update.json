@@ -1,15 +1,15 @@
 {
-  "versionCode": 82,
-  "versionName": "0.5.38",
-  "changelog": "- 更新下载线路更换：去掉在部分手机网络上无法访问的 gh-proxy.com，改用 ghfast.top\n- 更新下载失败时，弹窗会列出每条下载线路各自的失败原因，不再只显示其中一条",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.38.apk",
+  "versionCode": 83,
+  "versionName": "0.5.39",
+  "changelog": "- 平台专属的解析源现在固定排在通用解析源前面：X 链接一定先试 X · FxTwitter，失败才轮到 SnapAny、SaveTwitter、灵析助手\n- 各组内部的先后顺序不变，仍按设置页里排好的来",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.39.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.38.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.38.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.38.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.39.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.39.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.39.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "855e72a84e36ab6b4829b8d0ace75969058d0932da68408f0c4397e92529a82d",
-  "size": 9281239,
+  "sha256": "c471b0e5e92dd962518678dc599a2d1618018df7301dd961a6b748ff6d5cea15",
+  "size": 9281511,
   "force": false
 }
