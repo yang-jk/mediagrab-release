@@ -1,15 +1,15 @@
 {
-  "versionCode": 101,
-  "versionName": "0.5.57",
-  "changelog": "- 修复结果页下载按钮大部分区域点不动：首页底部导航栏在结果页隐藏后仍挡在下载按钮上方拦截触摸，现在隐藏期间不再拦截；按钮玻璃材质与「滑出边界才取消」保持不变",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.57.apk",
+  "versionCode": 102,
+  "versionName": "0.5.58",
+  "changelog": "- 结果页下载按钮改回 COUI 原生玻璃按钮，去掉自创的「滑出边界」判断，取消规则与 COUI 一致\n- 多视频结果页的标题不再被硬截断：改为省略号，折叠时的排版方式与单视频页的 COUI 大标题一致\n- 下载通知适配安卓原生实时动态通知：系统进度条样式，状态栏显示百分比；刷新间隔缩短到 0.5 秒，保存到相册阶段显示「正在保存到相册…」，并显示下载速度",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.58.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.57.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.57.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.57.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.58.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.58.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.58.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "d515b256b72164275bed298a751252d15441eefb9152ee7e154272083450559e",
-  "size": 9335691,
+  "sha256": "b9e91c6f55cbc243059140bb7669b87d11c9573c5daee0da569b4e7501ad867c",
+  "size": 9338939,
   "force": false
 }
