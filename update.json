@@ -1,15 +1,15 @@
 {
-  "versionCode": 108,
-  "versionName": "0.5.64",
-  "changelog": "- 下载完成后通知继续保持实况样式，不再变回普通通知，点「移除」可以关掉",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.64.apk",
+  "versionCode": 109,
+  "versionName": "0.5.65",
+  "changelog": "- 下载完成后通知右侧显示「已完成」，并保持实况样式\n- 点击「下载完成」通知打开相册里的照片或视频后，通知自动消失",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.65.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.64.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.64.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.64.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.65.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.65.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.65.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "ef11e01edd91cff713911224de16575af31154ac4e4724126bf96efee0846d7b",
-  "size": 9338331,
+  "sha256": "b8ad88ae5d90283c3ab71052bf4f2c728433cb0d81361c263a68ea6619f04be0",
+  "size": 9338207,
   "force": false
 }
