@@ -1,15 +1,15 @@
 {
-  "versionCode": 98,
-  "versionName": "0.5.54",
-  "changelog": "- 结果页下载按钮修复偶发点不动：COUI 按钮自带「手指位移超过系统滑动阈值就按拖拽处理并取消本次点击」的机制，底部通栏大按钮轻触时稍有位移就会被吞掉；现保留玻璃材质与独立背景源结构，点击不再受该机制影响，轻触即响应",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.54.apk",
+  "versionCode": 100,
+  "versionName": "0.5.56",
+  "changelog": "- 结果页下载按钮的取消条件改为「手指滑出按钮边界」：在按钮内轻触即响应，滑出后本次点击取消；玻璃材质不变",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.56.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.54.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.54.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.54.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.56.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.56.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.56.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "0b8b31787c6b4d1dabc1b92d386cbef3987db0cf4fe0b055e66a85ea922eec6a",
-  "size": 9334923,
+  "sha256": "bedb9427bb0dd00d481efcfa5adc26150f82708a1953302c048c9cf33e09bb3a",
+  "size": 9335659,
   "force": false
 }
