@@ -1,15 +1,15 @@
 {
-  "versionCode": 104,
-  "versionName": "0.5.60",
-  "changelog": "- 多视频结果页的顶栏改为直接使用和其他页面相同的 COUI 大标题，标题动画、模糊和字号表现保持一致",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.60.apk",
+  "versionCode": 105,
+  "versionName": "0.5.61",
+  "changelog": "- 下载图标统一换成 COUI 的圆形箭头图标：结果页下载按钮和下载通知使用同一套样式",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.61.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.60.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.60.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.60.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.61.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.61.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.61.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "c7be344bac13759f402a1d6fe1ec1ed866613f8720147a8448a4e9841086256e",
-  "size": 9331547,
+  "sha256": "f8303d98f06bfcbcda4e5d218f2bf350a6aa7d24a37fa0a72eb4b5161e6d1305",
+  "size": 9334155,
   "force": false
 }
