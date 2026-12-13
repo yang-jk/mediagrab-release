@@ -1,15 +1,15 @@
 {
-  "versionCode": 107,
-  "versionName": "0.5.63",
-  "changelog": "- 应用图标和下载通知左侧的图标换成圆形箭头图标，尺寸更大\n- 下载过程中保持设备不休眠，减少熄屏后下载或保存停住不动的情况",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.63.apk",
+  "versionCode": 108,
+  "versionName": "0.5.64",
+  "changelog": "- 下载完成后通知继续保持实况样式，不再变回普通通知，点「移除」可以关掉",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.64.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.63.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.63.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.63.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.64.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.64.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.64.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "d001c9b77d16314af4478521bba4d277e8590dab35e09fff09a33ffb8dd75b5f",
-  "size": 9337651,
+  "sha256": "ef11e01edd91cff713911224de16575af31154ac4e4724126bf96efee0846d7b",
+  "size": 9338331,
   "force": false
 }
