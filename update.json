@@ -1,15 +1,15 @@
 {
-  "versionCode": 100,
-  "versionName": "0.5.56",
-  "changelog": "- 结果页下载按钮的取消条件改为「手指滑出按钮边界」：在按钮内轻触即响应，滑出后本次点击取消；玻璃材质不变",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.56.apk",
+  "versionCode": 101,
+  "versionName": "0.5.57",
+  "changelog": "- 修复结果页下载按钮大部分区域点不动：首页底部导航栏在结果页隐藏后仍挡在下载按钮上方拦截触摸，现在隐藏期间不再拦截；按钮玻璃材质与「滑出边界才取消」保持不变",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.57.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.56.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.56.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.56.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.57.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.57.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.57.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "bedb9427bb0dd00d481efcfa5adc26150f82708a1953302c048c9cf33e09bb3a",
-  "size": 9335659,
+  "sha256": "d515b256b72164275bed298a751252d15441eefb9152ee7e154272083450559e",
+  "size": 9335691,
   "force": false
 }
