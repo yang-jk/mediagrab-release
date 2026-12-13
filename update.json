@@ -1,15 +1,15 @@
 {
-  "versionCode": 103,
-  "versionName": "0.5.59",
-  "changelog": "- 多视频结果页的标题动画与其他页面的 COUI 大标题保持一致：标题改为平滑跟随，不再直接贴着手指一步步跳动；页面内容仍跟随手指滚动，吸附回弹改为 COUI 同款弹簧",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.59.apk",
+  "versionCode": 104,
+  "versionName": "0.5.60",
+  "changelog": "- 多视频结果页的顶栏改为直接使用和其他页面相同的 COUI 大标题，标题动画、模糊和字号表现保持一致",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.60.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.59.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.59.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.59.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.60.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.60.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.60.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "4bc7e8ae9ade9a1df505024320576f992e02eb3182465a30ec47a860f156c969",
-  "size": 9339167,
+  "sha256": "c7be344bac13759f402a1d6fe1ec1ed866613f8720147a8448a4e9841086256e",
+  "size": 9331547,
   "force": false
 }
