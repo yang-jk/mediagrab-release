@@ -1,15 +1,15 @@
 {
-  "versionCode": 102,
-  "versionName": "0.5.58",
-  "changelog": "- 结果页下载按钮改回 COUI 原生玻璃按钮，去掉自创的「滑出边界」判断，取消规则与 COUI 一致\n- 多视频结果页的标题不再被硬截断：改为省略号，折叠时的排版方式与单视频页的 COUI 大标题一致\n- 下载通知适配安卓原生实时动态通知：系统进度条样式，状态栏显示百分比；刷新间隔缩短到 0.5 秒，保存到相册阶段显示「正在保存到相册…」，并显示下载速度",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.58.apk",
+  "versionCode": 103,
+  "versionName": "0.5.59",
+  "changelog": "- 多视频结果页的标题动画与其他页面的 COUI 大标题保持一致：标题改为平滑跟随，不再直接贴着手指一步步跳动；页面内容仍跟随手指滚动，吸附回弹改为 COUI 同款弹簧",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.59.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.58.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.58.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.58.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.59.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.59.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.59.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "b9e91c6f55cbc243059140bb7669b87d11c9573c5daee0da569b4e7501ad867c",
-  "size": 9338939,
+  "sha256": "4bc7e8ae9ade9a1df505024320576f992e02eb3182465a30ec47a860f156c969",
+  "size": 9339167,
   "force": false
 }
