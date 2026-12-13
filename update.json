@@ -1,15 +1,15 @@
 {
-  "versionCode": 95,
-  "versionName": "0.5.51",
-  "changelog": "- 结果页下载按钮重做为玻璃面板＋独立点击层：保留玻璃材质与轮廓光，去掉会抢手势的按钮形变触摸层，点击一次即响应，不再需要反复点",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.51.apk",
+  "versionCode": 96,
+  "versionName": "0.5.52",
+  "changelog": "- Cobalt/GreenVideo 网页解析不再把站点导航/社交链接当视频：只认真实视频直链与下载链接，过滤 github/官网/社交等噪声，不再出现一堆假「线路」；并尝试抓取页面封面\n- 说明：抖音分享页与小红书接口为无登录态兜底，易被验证墙拦截，可靠解析请优先用「抖音·网页」「小红书·网页」",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.52.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.51.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.51.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.51.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.52.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.52.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.52.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "2c0023505797b4d83608142de92f906bfdcee384e88bf781cbc9e6cb2981a6d4",
-  "size": 9336603,
+  "sha256": "b0e2b14ae1823434f4f43a3bddc8f0f715de94bbd3c2c07908989748b242e488",
+  "size": 9337867,
   "force": false
 }
