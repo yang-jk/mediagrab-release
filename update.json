@@ -1,15 +1,15 @@
 {
-  "versionCode": 106,
-  "versionName": "0.5.62",
-  "changelog": "- 下载实况通知：右侧只显示百分比，下载到 100% 后直接变成「下载完成」\n- 点击「下载完成」通知可以直接在相册里打开对应的照片或视频（一次下载多个文件时打开第一个）\n- 下载通知左侧的图标换成更大的圆形箭头图标\n- 结果页下载按钮的图标恢复为之前的样式",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.62.apk",
+  "versionCode": 107,
+  "versionName": "0.5.63",
+  "changelog": "- 应用图标和下载通知左侧的图标换成圆形箭头图标，尺寸更大\n- 下载过程中保持设备不休眠，减少熄屏后下载或保存停住不动的情况",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.63.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.62.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.62.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.62.apk"
+    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.63.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.63.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.63.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "af9c5b3ac25d732b02990540618002b75da30e5bfb7ce1e83a3d29ea4cd05340",
-  "size": 9333143,
+  "sha256": "d001c9b77d16314af4478521bba4d277e8590dab35e09fff09a33ffb8dd75b5f",
+  "size": 9337651,
   "force": false
 }
