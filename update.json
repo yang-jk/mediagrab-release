@@ -2,10 +2,16 @@
   "versionCode": 110,
   "versionName": "0.5.66",
   "changelog": "- COUI-Kit 升级到 17.0.2：底部导航栏拖动切页新增触感反馈，修复拖动预选后取消仍误切页\n- 结果页下载按钮点击后直接在按钮上显示下载进度，下载中或完成后点按钮可进入下载页\n- 下载失败时按钮显示「点击重试」；相同选择不会重复提交，切换清晰度或增减图片后可重新下载",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.66.apk",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.66.apk",
   "apkUrls": [
-    "https://ghfast.top/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.66.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.66.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.66.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.66.apk",
     "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.66.apk",
+    "https://fastly.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.66.apk",
+    "https://gcore.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.66.apk",
+    "https://testingcf.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.66.apk",
+    "https://jsdelivr.b-cdn.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.66.apk",
     "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.66.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
