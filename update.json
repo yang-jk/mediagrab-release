@@ -1,21 +1,21 @@
 {
-  "versionCode": 115,
-  "versionName": "0.5.71",
-  "changelog": "- 主页作品页：去掉顶部计数行，标题只显示作者名，总数移到列表末尾；轻点封面可直接全屏预览（视频播放 / 图集左右滑动），勾选改为只点右上角圆圈",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.71.apk",
+  "versionCode": 116,
+  "versionName": "0.5.72",
+  "changelog": "- 剪贴板识别：冷启动和每次从后台回到前台都会识别，剪贴板里是支持的新链接就直接解析并进入结果页；同一段文案只自动处理一次\n- 预览页动图：改用 TextureView 渲染，修复动图错位、只露出一条的问题；动图循环播放时不再显示视频进度条和暂停按钮\n- 主页作品「加载更多」：优先使用已预取的下一页，增强滚动触发（内部滚动容器、scroll/wheel 事件、加载更多按钮），等待时间延长到 15 秒",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.72.apk",
   "apkUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.71.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.71.apk",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.71.apk",
-    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.71.apk",
-    "https://fastly.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.71.apk",
-    "https://gcore.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.71.apk",
-    "https://testingcf.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.71.apk",
-    "https://jsdelivr.b-cdn.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.71.apk",
-    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.71.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.72.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.72.apk",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.72.apk",
+    "https://cdn.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.72.apk",
+    "https://fastly.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.72.apk",
+    "https://gcore.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.72.apk",
+    "https://testingcf.jsdelivr.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.72.apk",
+    "https://jsdelivr.b-cdn.net/gh/yang-jk/mediagrab-release@main/MediaGrab-0.5.72.apk",
+    "https://raw.githubusercontent.com/yang-jk/mediagrab-release/main/MediaGrab-0.5.72.apk"
   ],
   "pageUrl": "https://github.com/yang-jk/mediagrab-release",
-  "sha256": "5b2b870ba87995beee0399f9fe5ac59d5ce91f255bf0e80789f3ce411c0f6e0e",
-  "size": 9432299,
+  "sha256": "dbdc2f14fadaf28dfbe3138183c787d13cc91aeb91de99cffef67a3bb9263b38",
+  "size": 9445179,
   "force": false
 }
